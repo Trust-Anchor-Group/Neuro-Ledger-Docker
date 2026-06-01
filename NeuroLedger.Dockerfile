@@ -733,6 +733,9 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Pipe.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Pipe.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Pipe.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Queue.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Queue.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Queue.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Socket.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Socket.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Events.Socket.xml", \
@@ -898,6 +901,9 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.MongoDB.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.MongoDB.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.MongoDB.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.Queues.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.Queues.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.Queues.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.Serialization.Compiled.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.Serialization.Compiled.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Persistence.Serialization.Compiled.xml", \
@@ -1141,6 +1147,9 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Things.Xmpp.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Things.Xmpp.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Things.Xmpp.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.WebService.Queue.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.WebService.Queue.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.WebService.Queue.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.WebService.Script.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.WebService.Script.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.WebService.Script.xml", \
@@ -1534,6 +1543,16 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Highlight/styles/agate.css", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Highlight/styles/androidstudio.css", \
 	"/opt/IoTGateway/Highlight/styles/"]
+
+COPY [ \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Reports/Counters/BillableCounters.rpx", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Reports/Counters/CompareCounters.rpx", \
+	"/var/lib/temp/Reports/Counters/"]
+
+COPY [ \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Reports/Counters/BillableCounters.rpx", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Reports/Counters/CompareCounters.rpx", \
+	"/opt/IoTGateway/Reports/Counters/"]
 
 COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Reports/Files/CompareFolders.rpx", \
