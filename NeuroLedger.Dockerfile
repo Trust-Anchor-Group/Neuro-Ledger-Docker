@@ -790,6 +790,15 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Layout.Layout2D.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Layout.Layout2D.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Layout.Layout2D.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Content.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Content.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Content.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Events.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Events.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Events.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.xml", \
@@ -811,6 +820,12 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.JsonRpc.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.JsonRpc.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.JsonRpc.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.Mcp.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.Mcp.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.Mcp.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.OAuth.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.OAuth.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.OAuth.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Modbus.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Modbus.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Modbus.xml", \
@@ -1590,6 +1605,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MarkdownEditor.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/GlobalComponents.js", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Master.md", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MasterOAuth.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.js", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/PromptPopup.md", \
@@ -1638,6 +1654,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MarkdownEditor.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/GlobalComponents.js", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Master.md", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MasterOAuth.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.js", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/PromptPopup.md", \
