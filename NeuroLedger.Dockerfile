@@ -799,6 +799,9 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Xmpp.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Xmpp.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Xmpp.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.xml", \
