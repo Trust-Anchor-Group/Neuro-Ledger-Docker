@@ -802,6 +802,12 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Identity.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Identity.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Identity.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Publish.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Publish.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Publish.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Script.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Script.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Script.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Xmpp.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Xmpp.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Xmpp.xml", \
