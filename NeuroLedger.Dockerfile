@@ -458,6 +458,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/netstandard.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/WindowsBase.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/DnsClient.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/libSkiaSharp.so", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/MongoDB.Bson.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/MongoDB.Driver.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/MySqlConnector.dll", \
@@ -1217,6 +1218,10 @@ COPY [ \
 	"IoTGateway/Utilities/Waher.Utility.Asn1ToCSharp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Asn1ToCSharp.dll", \
 	"IoTGateway/Utilities/Waher.Utility.Asn1ToCSharp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Asn1ToCSharp.deps.json", \
 	"IoTGateway/Utilities/Waher.Utility.Asn1ToCSharp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Asn1ToCSharp.runtimeconfig.json", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat.dll", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat.deps.json", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat.runtimeconfig.json", \
 	"IoTGateway/Utilities/Waher.Utility.Csp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Csp", \
 	"IoTGateway/Utilities/Waher.Utility.Csp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Csp.dll", \
 	"IoTGateway/Utilities/Waher.Utility.Csp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Csp.deps.json", \
@@ -2269,7 +2274,9 @@ RUN ["cp", "-ru", "/var/lib/temp/.", "/var/lib/IoT Gateway"]
 
 RUN ["rm", "-rf", "/var/lib/temp/"]
 
-RUN ["chmod", "+x", "/opt/IoTGateway/Waher.IoTGateway.Svc", "/opt/IoTGateway/Waher.Utility.AnalyzeClock", "/opt/IoTGateway/Waher.Utility.AnalyzeDB", "/opt/IoTGateway/Waher.Utility.Asn1ToCSharp", "/opt/IoTGateway/Waher.Utility.Csp", "/opt/IoTGateway/Waher.Utility.DeleteDB", "/opt/IoTGateway/Waher.Utility.ExStat", "/opt/IoTGateway/Waher.Utility.Extract", "/opt/IoTGateway/Waher.Utility.GenManifest", "/opt/IoTGateway/Waher.Utility.Install", "/opt/IoTGateway/Waher.Utility.Markdown", "/opt/IoTGateway/Waher.Utility.RegEx", "/opt/IoTGateway/Waher.Utility.RunScript", "/opt/IoTGateway/Waher.Utility.Sign", "/opt/IoTGateway/Waher.Utility.TextDiff", "/opt/IoTGateway/Waher.Utility.Transform", "/opt/IoTGateway/Waher.Utility.Translate", "/opt/IoTGateway/Waher.Utility.Upload"]
+RUN ["sh", "-c", "apt-get update && apt-get install -y --no-install-recommends libfontconfig1 fonts-dejavu-core && rm -rf /var/lib/apt/lists/*"]
+
+RUN ["chmod", "+x", "/opt/IoTGateway/Waher.IoTGateway.Svc", "/opt/IoTGateway/Waher.Utility.AnalyzeClock", "/opt/IoTGateway/Waher.Utility.AnalyzeDB", "/opt/IoTGateway/Waher.Utility.Asn1ToCSharp", "/opt/IoTGateway/Waher.Utility.CodeStat", "/opt/IoTGateway/Waher.Utility.Csp", "/opt/IoTGateway/Waher.Utility.DeleteDB", "/opt/IoTGateway/Waher.Utility.ExStat", "/opt/IoTGateway/Waher.Utility.Extract", "/opt/IoTGateway/Waher.Utility.GenManifest", "/opt/IoTGateway/Waher.Utility.Install", "/opt/IoTGateway/Waher.Utility.Markdown", "/opt/IoTGateway/Waher.Utility.RegEx", "/opt/IoTGateway/Waher.Utility.RunScript", "/opt/IoTGateway/Waher.Utility.Sign", "/opt/IoTGateway/Waher.Utility.TextDiff", "/opt/IoTGateway/Waher.Utility.Transform", "/opt/IoTGateway/Waher.Utility.Translate", "/opt/IoTGateway/Waher.Utility.Upload"]
 
 RUN ["/opt/IoTGateway/Waher.Utility.Install", "-m", "/opt/IoTGateway/Waher.Service.NeuroLedger.manifest", "-d", "/var/lib/IoT Gateway", "-s", "/opt/IoTGateway/Waher.IoTGateway.Svc", "-i"]
 
