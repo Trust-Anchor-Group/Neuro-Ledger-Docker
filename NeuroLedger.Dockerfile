@@ -146,9 +146,9 @@ ARG GATEWAY_DOMAIN_NAME
 ENV GATEWAY_DOMAIN_NAME=""
 LABEL env.GATEWAY_DOMAIN_NAME="Main Domain Name of the gateway."
 
-ARG GATEWAY_DOMAIN_ALT_NAMES
-ENV GATEWAY_DOMAIN_ALT_NAMES=""
-LABEL env.GATEWAY_DOMAIN_ALT_NAMES="Comma-separated list of alternative domain names for the gateway, if defined."
+ARG GATEWAY_DOMAIN_ALT
+ENV GATEWAY_DOMAIN_ALT=""
+LABEL env.GATEWAY_DOMAIN_ALT="Comma-separated list of alternative domain names for the gateway, if defined."
 
 ARG GATEWAY_DYNDNS
 ENV GATEWAY_DYNDNS="false"
